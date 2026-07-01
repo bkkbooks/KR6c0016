@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6c0016/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0016/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖佛母般若波羅蜜多九頌精義論
+  identifiers:
+    krp: KR6c0016
+    cbeta: T25n1516
+    cbeta_old_id: T25n1516
+    authorityid: CA0002964
+    json_key: T1516
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T25/T25n1516.xml
+    old_id: T25n1516
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0016_000-T.yaml, hash: 'sha256:74c25e891d9fdd20bce98555d8a4d89f14a7ae860cc1ed0caac6a3bc2e294fff'}
+  - {seq: 1, filename: KR6c0016_001-T.yaml, hash: 'sha256:e4eb837e2caaeb80ab3c0c85db96cd88dad8a0c6d04e4e0e857daf8a4220aef8'}
+  - {seq: 2, filename: KR6c0016_002-T.yaml, hash: 'sha256:7d7dc84fb47e140c7a06478555875c191b90c3947bce9650ec8e25f8bf43a204'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0016_000-T.markers.yaml, hash: 'sha256:64f120dcff471ae30516e6be4e358959f557c83d5b3b25901c5430610f092ed9'}
+  - {seq: 1, role: markers, filename: assets/KR6c0016_001-T.markers.yaml, hash: 'sha256:40143e1eccc1d272d365ae04251e13475f326e1f6eeca00e3e09a41312244951'}
+  - {seq: 2, role: markers, filename: assets/KR6c0016_002-T.markers.yaml, hash: 'sha256:06dd832f53e26c23b5873b41af8e6135fe8e6e42af9ce539bacf503ebfc6fddf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0016_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1425
+  label: '聖佛母般若波羅蜜多九頌精義
+
+    論卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0016_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 1605
+  label: '聖佛母般若波羅蜜多九頌精義
+
+    論卷下'
+  type: juan
+  level: 1
+hash: sha256:358fac72da736c903eb1489f3468a5c3d2f3a761400b7c718bfbdcaa844b84e1

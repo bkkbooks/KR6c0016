@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0016/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖佛母般若波羅蜜多九頌精義論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T25/T25n1516.xml
+    old_id: T25n1516
+hash: sha256:74c25e891d9fdd20bce98555d8a4d89f14a7ae860cc1ed0caac6a3bc2e294fff
